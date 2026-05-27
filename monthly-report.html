@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Monthly Report - POS</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-light">
+
+<nav class="navbar navbar-dark bg-dark">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="dashboard.html">Mini POS</a>
+  </div>
+</nav>
+
+<div class="container-fluid">
+  <div class="row">
+    <aside class="col-md-2 bg-dark vh-100 p-3 text-white">
+      <h5>Admin</h5>
+      <ul class="nav flex-column">
+        <li class="nav-item"><a class="nav-link text-white" href="dashboard.html">Dashboard</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="categories.html">Categories</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="products.html">Products</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="sales.html">Sales</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="daily-report.html">Daily Report</a></li>
+        <li class="nav-item"><a class="nav-link active text-white" href="monthly-report.html">Monthly Report</a></li>
+      </ul>
+    </aside>
+
+    <main class="col-md-10 p-4">
+      <h2>Monthly Report</h2>
+
+      <div class="mb-3 d-flex gap-2 align-items-center">
+        <select id="reportMonth" class="form-select w-auto">
+          <option value="">Month</option>
+          <option value="1">January</option><option value="2">February</option><option value="3">March</option>
+          <option value="4">April</option><option value="5">May</option><option value="6">June</option>
+          <option value="7">July</option><option value="8">August</option><option value="9">September</option>
+          <option value="10">October</option><option value="11">November</option><option value="12">December</option>
+        </select>
+        <input type="number" id="reportYear" class="form-control w-auto" placeholder="Year" value="">
+        <button class="btn btn-primary" id="btnLoadMonthly">Load</button>
+      </div>
+
+      <div id="monthlyReportResult"></div>
+    </main>
+  </div>
+</div>
+
+<script src="js/reports.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

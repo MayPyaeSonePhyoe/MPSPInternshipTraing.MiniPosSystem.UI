@@ -1,0 +1,6 @@
+/* Minimal custom styling to complement Bootstrap */
+body { font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; }
+.sidebar { min-height: 100vh; }
+.card { border-radius: 8px; }
+.table td, .table th { vertical-align: middle; }
+#productsContainer .card { min-height: 120px; }
